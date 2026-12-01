@@ -1,12 +1,12 @@
 {
-    "version": "11.0",
+    "version": "11.1",
     "description": "Servy lets you run any app as a native Windows service with full control over working directory, startup type, process priority, logging, health checks, pre-launch scripts and parameters.",
     "homepage": "https://servy-win.github.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aelassas/servy/releases/download/v11.0/servy-11.0-x64-installer.exe",
-            "hash": "37a7d262cbaa2cefdeb35346cbb9cae9b2c74b008a4f321ca3c824ba821a5f03"
+            "url": "https://github.com/aelassas/servy/releases/download/v11.1/servy-11.1-x64-installer.exe",
+            "hash": "8381b4f9f3d502212a9f0bbc0b049562159abe6a8e5336374282953e8fc71f9e"
         }
     },
     "innosetup": true,
