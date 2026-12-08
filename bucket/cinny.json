@@ -1,13 +1,13 @@
 {
-    "version": "4.12.8",
+    "version": "5.0.1",
     "homepage": "https://cinny.in/",
     "description": "A simple, elegant and secure Matrix client protected by e2ee with the power of open source.",
     "license": "MIT",
     "notes": "Settings are stored in the ~\\AppData\\Local\\in.cinny.app directory.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cinnyapp/cinny-desktop/releases/download/v4.12.8/Cinny_desktop-x86_64.msi",
-            "hash": "aaa9a2ad8193618f6d381eabcf54b580bd242b00c71075e6b8e8ae1f85350175"
+            "url": "https://github.com/cinnyapp/cinny-desktop/releases/download/v5.0.1/Cinny_desktop-x86_64.msi",
+            "hash": "ad49758356e47784fe42bdeae8e5b297830d5beec7284de711b13587e78150fd"
         }
     },
     "extract_dir": "PFiles\\Cinny",
