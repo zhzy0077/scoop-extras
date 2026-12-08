@@ -1,12 +1,12 @@
 {
-    "version": "7.1.1",
+    "version": "7.2.0",
     "description": "Cross-platform Desktop App for android messages.",
     "homepage": "https://github.com/OrangeDrangon/android-messages-desktop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.1.1/Android-Messages-v7.1.1-win-x64.portable.exe#/dl.7z",
-            "hash": "sha512:d7546eead0240ba7e1f70060b86334050137d092bc0346ff49add0ccb0d3be7195620f4ab665c5282c5f693f73ca74c566064a4c124cd5a9848a1a90033e2441",
+            "url": "https://github.com/OrangeDrangon/android-messages-desktop/releases/download/v7.2.0/Android-Messages-v7.2.0-win-x64.portable.exe#/dl.7z",
+            "hash": "sha512:32d75690e5b4349e1cefd3b9ad76c38f022f9f165daf9beee23e660cf1425ef33b6918c14fe98ce1316267472976297d59cb5d2a013d9382ab32dd26d9736471",
             "extract_dir": "$PLUGINSDIR"
         }
     },
