@@ -1,12 +1,12 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Play videos side-by-side",
     "homepage": "https://github.com/vzhd1701/gridplayer",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vzhd1701/gridplayer/releases/download/v0.6.0/GridPlayer-0.6.0-win64-portable.zip",
-            "hash": "1f814f52ed36db267570442c86fe481f9cd27196282d2f53e8285ae8a64c5dbd"
+            "url": "https://github.com/vzhd1701/gridplayer/releases/download/v0.7.0/GridPlayer-0.7.0-win64-portable.zip",
+            "hash": "02cd18806df4be29ce1cd818123d7cce1b9d23962ea9061d87ebe9641fb33a63"
         }
     },
     "extract_dir": "GridPlayer",
