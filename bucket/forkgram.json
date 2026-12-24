@@ -1,13 +1,13 @@
 {
-    "version": "7.5.3",
+    "version": "7.5.4",
     "description": "Fork of Telegram Desktop messaging app.",
     "homepage": "https://t.me/forkgram",
     "license": {
         "identifier": "GPL-3.0-openssl-exception",
         "url": "https://github.com/Forkgram/tdesktop/blob/dev/LICENSE"
     },
-    "url": "https://github.com/Forkgram/tdesktop/releases/download/v7.5.3/Telegram.zip",
-    "hash": "e625cf2f8ac2817e5f5def610970df39da496ebd1d8033449f1c46e9ce956b5c",
+    "url": "https://github.com/Forkgram/tdesktop/releases/download/v7.5.4/Telegram.zip",
+    "hash": "ea44ae2fcf5e4a45a11415dfdefcbe5b8bbde2d28856acf8d8d4664db1ee1218",
     "pre_install": "if (Test-Path \"$persist_dir\\log.txt\") { Copy-Item \"$persist_dir\\log.txt\" \"$dir\\\" }",
     "pre_uninstall": "if (Test-Path \"$dir\\log.txt\") { Copy-Item \"$dir\\log.txt\" \"$persist_dir\\\" }",
     "bin": [
